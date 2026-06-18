@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <h2 class="logo">E-Portfolio</h2>
+            <button class="toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="navbar">
+                <a href="full-stack.html" id="full">Full-Stack Development</a>
+                <a href="HTML.html" id="html"><i class="fa-brands fa-html5"></i>HTML</a>
+                <a href="CSS.html" id="css"><i class="fa-brands fa-css3-alt"></i>CSS</a>
+                <a href="Javascript.html" id="js"><i class="fa-brands fa-square-js"></i>Javascript</a>
+                <a href="Bootstrap.html" id="bootstrap"><i class="fa-brands fa-bootstrap"></i>Bootstrap</a>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="html-content">
+            <button id="BackBtn"><i class="fa-solid fa-arrow-left"><a href="index.html"></a></i></button>
+            <div class="html-topic">
+                <i class="fa-brands fa-html5"></i>
+                <h1>HTML</h1>
+            </div>
+            <div class="about-html">
+                <p class="define-html">HTML (HyperText Markup Language) is the foundation of every web page. It defines the structure and content using elements and tags.</p>
+                <h3>What is HTML?</h3>
+                <p id="html">HTML uses tags to define different types of content. Tags come in pairs - an opening tag and a closing tag - and browsers use them to decide how to display content.</p>
+                <img src="image/html-code.jpeg" alt="HTML Code Image">
+                <h4>Common HTML Elements</h4>
+                <div class="html-elements">
+                    <div class="info-card">
+                        <h5 style="font-family:monospace;">&lt;h1&gt;  &lt;h6&gt;</h5>
+                        <p>Headings from largest (h1) to smallest (h6)</p>
+                    </div>
+                    <div class="info-card">
+                        <h5 style="font-family:monospace;">&lt;p&gt;</h5>
+                        <p>Paragraph of text</p>
+                    </div>
+                    <div class="info-card">
+                        <h5 style="font-family:monospace;">&lt;a href&gt;</h5>
+                        <p>Hyperlink to another page or resource</p>
+                    </div>
+                    <div class="info-card">
+                        <h5 style="font-family:monospace;">&lt;img src&gt;</h5>
+                        <p>Embed an image</p>
+                    </div>
+                    <div class="info-card">
+                        <h5 style="font-family:monospace;">&lt;ul&gt; / &lt;ol&gt;</h5>
+                        <p>Unordered or ordered lists</p>
+                    </div>
+                    <div class="info-card">
+                        <h5 style="font-family:monospace; color:var(--accent2)">&lt;form&gt;</h5>
+                        <p>User input form</p>
+                    </div>
+                    <div class="info-card">
+                        <h5 style="font-family:monospace;">&lt;div&gt; / &lt;span&gt;</h5>
+                        <p>Generic container elements</p>
+                    </div>
+                </div>
+                <h3>Semantic HTML</h3>
+                <p class="abo-html">Semantic tags give meaning to the content, making it easier for browsers, search engines, and screen readers to understand the page.</p>
+                <img id="semantic" src="image/semantic-html.jpeg" alt="semantic html">
+                <h3>Demonstrating Html with Practical and live demo</h3>
+                <div id="live-demo-html">
+                    
+                    <div id="live-about-html">
+                        <h5>What is Html</h5>
+                        <p id="livedemo">HTML is the skeleton of every webpage. It tells the browser what content exists — headings, paragraphs, images, forms — but not how they should look.
+
+                            Think of it like the frame of a building. Without it, nothing else can stand.</p>
+                        <ol type="number">
+                            <li>Tags wrap content like &lt;form&gt;,&lt;input&gt;,&lt;label&gt;</li>
+                            <li>Attributes give extra info like type="text" or placeholder="....."</li>
+                            <li>No color, no fonts - the browser renders everything in its default ugly style</li>
+                        </ol>
+                        <hr>
+                        <p>The form on the right is pure HTML — no CSS applied. This is exactly what a browser shows before any styling.</p>
+                        
+                    </div>
+                    <div id="live-demo">
+                         <p> raw html, no styling</p> 
+                         <form>
+                         <span>Name:</span>
+                         <br>
+                         <input name="name" id="name" type="text" placeholder="Enter your name"> 
+                         <br>
+                         <span>Email:</span>
+                         <br>
+                         <input name="email" id="email" type="text" placeholder="Enter your email"> 
+                         <br>
+                         <span>Message:</span>
+                         <br>
+                         <textarea id="hmm" placeholder="Write your message....."> </textarea>
+                         <br>
+                         <button id="submit" type="submit">Submit</button>
+                         </form> 
+                        
+                    </div>
+    
+                </div>
+            </div>
+
+        </div>
+    </section>
+          <!-- FOOTER -->
+  <footer class="footer-premium">
+    <div class="container-premium-html">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand-name"><span class="dot"></span> My Portfolio</div>
+          <p>A showcase of my skills in web development, demonstrating my ability to create static and dynamic applications.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Technologies</h5>
+          <a href="HTML.html">HTML</a>
+          <a href="CSS.html">CSS</a>
+          <a href="Javascript.html">JavaScript</a>
+          <a href="Bootstrap.css">Bootstrap</a>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <a href="index.html">Home</a>
+          <a href="fullstack.html">Full Stack</a>
+        </div>
+        <div class="footer-col">
+          <h5>Social Media</h5>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61576583191707"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AmishAle"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/amish.ale"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Copyright: Amish Ale</p>
+        <p>Built with HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html>

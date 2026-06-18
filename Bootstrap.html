@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <h2 class="logo">E-Portfolio</h2>
+            <button class="toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="navbar">
+                <a href="full-stack.html" id="full">Full-Stack Development</a>
+                <a href="HTML.html" id="html"><i class="fa-brands fa-html5"></i>HTML</a>
+                <a href="CSS.html" id="css"><i class="fa-brands fa-css3-alt"></i>CSS</a>
+                <a href="Javascript.html" id="js"><i class="fa-brands fa-square-js"></i>Javascript</a>
+                <a href="Bootstrap.html" id="bootstrap"><i class="fa-brands fa-bootstrap"></i>Bootstrap</a>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="bootstrap-content">
+            <button id="BackBtn-bs"><i class="fa-solid fa-arrow-left"><a href="index.html"></a></i></button>
+            <div class="bootstrap-topic">
+                <i class="fa-brands fa-bootstrap"></i>
+                <h1>Bootstrap</h1>
+            </div>
+            <div class="about-bs">
+                <p>Bootstrap is a free, open-source CSS framework that provides pre-built components and a grid system
+                    for building responsive, mobile-first websites quickly.</p>
+                <h3 id="bs-what">What is Bootstrap?</h3>
+                <p>Bootstrap was created by Twitter and is one of the most popular front-end frameworks. It includes a
+                    12-column grid system, ready-made components like buttons, navbars, modals, and utility classes for
+                    spacing, colours, and more.</p>
+                <div class="code-block-css">
+                    <pre><span class="com">&lt;!-- Add Bootstrap via CDN --&gt;</span>
+<span class="tag-c">&lt;link</span> <span class="attr">href</span>=<span class="str">"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"</span>
+      <span class="attr">rel</span>=<span class="str">"stylesheet"</span><span class="tag-c">&gt;</span></pre>
+                </div>
+                <h3 id="bs-what">The 12-Column Grid System</h3>
+                <p>Bootstrap divides the page into 12 equal columns. You combine column classes to control how wide
+                    elements are at different screen sizes.</p>
+                <div class="code-block-css">
+                    <pre><span class="tag-c">&lt;div</span> <span class="attr">class</span>=<span class="str">"row"</span><span class="tag-c">&gt;</span>
+  <span class="tag-c">&lt;div</span> <span class="attr">class</span>=<span class="str">"col-md-4"</span><span class="tag-c">&gt;</span>4 columns<span class="tag-c">&lt;/div&gt;</span>
+  <span class="tag-c">&lt;div</span> <span class="attr">class</span>=<span class="str">"col-md-4"</span><span class="tag-c">&gt;</span>4 columns<span class="tag-c">&lt;/div&gt;</span>
+  <span class="tag-c">&lt;div</span> <span class="attr">class</span>=<span class="str">"col-md-4"</span><span class="tag-c">&gt;</span>4 columns<span class="tag-c">&lt;/div&gt;</span>
+<span class="tag-c">&lt;/div&gt;</span></pre>
+                </div>
+                <div class="demo-box">
+                    <label>Live Bootstrap Grid Demo</label>
+                    <div class="container-fluid p-0">
+                        <div class="row g-2">
+                            <div class="col-md-4">
+                                <div
+                                    style="background:#e8c97e22; width: 60vw; border:1px solid #252a35; border-radius:6px; padding:0.8rem; text-align:center; color:var(--muted); font-size:0.85rem">
+                                    .col-md-4 </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div
+                                    style="background:#7eb8e822; border:1px solid #252a35; border-radius:6px; padding:0.8rem; text-align:center; color:var(--muted); font-size:0.85rem">
+                                    .col-md-4 </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div
+                                    style="background:#6ee7b722; border:1px solid #252a35; border-radius:6px; padding:0.8rem; text-align:center; color:var(--muted); font-size:0.85rem">
+                                    .col-md-4 </div>
+                            </div>
+                        </div>
+                        <div class="row g-2 mt-1">
+                            <div class="col-md-6">
+                                <div
+                                    style="background:#a78bfa22; border:1px solid #252a35; border-radius:6px; padding:0.8rem; text-align:center; color:var(--muted); font-size:0.85rem">
+                                    .col-md-6</div>
+                            </div>
+                            <div class="col-md-6">
+                                <div
+                                    style="background:#fb923c22; border:1px solid #252a35; border-radius:6px; padding:0.8rem; text-align:center; color:var(--muted); font-size:0.85rem">
+                                    .col-md-6</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h3 id="bs-what">Bootstrap Buttons</h3>
+                <p>Bootstrap provides pre-styled button classes for different purposes and states.</p>
+                <div class="code-block-css">
+                    <pre><span class="tag-c">&lt;button</span> <span class="attr">class</span>=<span class="str">"btn btn-primary"</span><span class="tag-c">&gt;</span>Primary<span class="tag-c">&lt;/button&gt;</span>
+<span class="tag-c">&lt;button</span> <span class="attr">class</span>=<span class="str">"btn btn-success"</span><span class="tag-c">&gt;</span>Success<span class="tag-c">&lt;/button&gt;</span>
+<span class="tag-c">&lt;button</span> <span class="attr">class</span>=<span class="str">"btn btn-outline-warning"</span><span class="tag-c">&gt;</span>Warning<span class="tag-c">&lt;/button&gt;</span></pre>
+                </div>
+                <div class="demo-box">
+                    <label>Live Buttons</label>
+                    <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+                        <button class="btn btn-primary">Primary</button>
+                        <button class="btn btn-success">Success</button>
+                        <button class="btn btn-danger">Danger</button>
+                        <button class="btn btn-outline-warning">Outline</button>
+                        <button class="btn btn-secondary">Secondary</button>
+                    </div>
+                </div>
+                <h3 id="bs-what">Bootstrap Alerts</h3>
+                <p>Bootstrap alerts are used to display important messages to the user.</p>
+                <div class="demo-box">
+                    <label>Bootstrap Alert Examples</label>
+                    <div class="alert alert-success" role="alert">✅ Success! Your changes have been saved.</div>
+                    <div class="alert alert-warning" role="alert">⚠️ Warning: Please check your input before continuing.
+                    </div>
+                    <div class="alert alert-danger" role="alert">❌ Error: Something went wrong. Please try again.</div>
+                </div>
+                <h3 id="bs-what">Responsive Breakpoints</h3>
+                <div class="section">
+                    <div class="info-card">
+                        <h3><code style="color:var(--accent2)">.col-xs-*</code> — &lt;576px</h3>
+                        <p>Extra small (mobile phones)</p>
+                    </div>
+                    <div class="info-card">
+                        <h3><code style="color:var(--accent2)">.col-sm-*</code> — ≥576px</h3>
+                        <p>Small (large phones)</p>
+                    </div>
+                    <div class="info-card">
+                        <h3><code style="color:var(--accent2)">.col-md-*</code> — ≥768px</h3>
+                        <p>Medium (tablets)</p>
+                    </div>
+                    <div class="info-card">
+                        <h3><code style="color:var(--accent2)">.col-lg-*</code> — ≥992px</h3>
+                        <p>Large (desktops)</p>
+                    </div>
+                    <div class="info-card">
+                        <h3><code style="color:var(--accent2)">.col-xl-*</code> — ≥1200px</h3>
+                        <p>Extra large (wide screens)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+                  <!-- FOOTER -->
+  <footer class="footer-premium">
+    <div class="container-premium-bs">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand-name"><span class="dot"></span> My Portfolio</div>
+          <p>A showcase of my skills in web development, demonstrating my ability to create static and dynamic applications.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Technologies</h5>
+          <a href="HTML.html">HTML</a>
+          <a href="CSS.html">CSS</a>
+          <a href="Javascript.html">JavaScript</a>
+          <a href="Bootstrap.css">Bootstrap</a>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <a href="index.html">Home</a>
+          <a href="fullstack.html">Full Stack</a>
+        </div>
+        <div class="footer-col">
+          <h5>Social Media</h5>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61576583191707"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AmishAle"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/amish.ale"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Copyright: Amish Ale</p>
+        <p>Built with HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html>

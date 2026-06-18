@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <h2 class="logo">E-Portfolio</h2>
+            <button class="toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="navbar">
+                <a href="full-stack.html" id="full">Full-Stack Development</a>
+                <a href="HTML.html" id="html"><i class="fa-brands fa-html5"></i>HTML</a>
+                <a href="CSS.html" id="css"><i class="fa-brands fa-css3-alt"></i>CSS</a>
+                <a href="Javascript.html" id="js"><i class="fa-brands fa-square-js"></i>Javascript</a>
+                <a href="Bootstrap.html" id="bootstrap"><i class="fa-brands fa-bootstrap"></i>Bootstrap</a>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="js-content">
+            <button id="BackBtn-js"><i class="fa-solid fa-arrow-left"><a href="index.html"></a></i></button>
+            <div class="js-topic">
+                <i class="fa-brands fa-square-js"></i>
+                <h1>Javascript</h1>
+            </div>
+            <div class="about-js">
+                <p>JavaScript is the programming language of the web. It runs in the browser and makes pages interactive
+                    — responding to clicks, updating content, and communicating with servers.</p>
+                <h3 id="js-what">What is Javascript ?</h3>
+                <p>JavaScript (JS) runs on the client-side (in the user's browser) and can also run server-side via
+                    Node.js. It works alongside HTML and CSS as one of the three core web technologies.</p>
+
+                <div class="code-block-css">
+                    <pre><span class="com">// Variables</span>
+<span class="kw">let</span> name  = <span class="str">"Alice"</span>;
+<span class="kw">const</span> age = 22;
+
+<span class="com">// Function</span>
+<span class="kw">function</span> greet(person) {
+  <span class="kw">return</span> <span class="str">`Hello, ${person}!`</span>;
+}
+
+<span class="com">// Output to console</span>
+console.<span class="kw">log</span>(greet(name));  <span class="com">// Hello, Alice!</span></pre>
+                </div>
+                <h3 id="js-what">Key JavaScript Concepts</h3>
+                <div class="section">
+                    <div class="info-card">
+                        <h3>Variables</h3>
+                        <p>let, const, var — store data values</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Functions</h3>
+                        <p>Reusable blocks of code</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Events</h3>
+                        <p>Respond to user actions (click, input, etc.)</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>DOM</h3>
+                        <p>Access and modify HTML elements</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Arrays</h3>
+                        <p>Store lists of values</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Objects</h3>
+                        <p>Key-value pairs for structured data</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Fetch</h3>
+                        <p>Communicate with the server asynchronously</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>ES6+</h3>
+                        <p>Modern syntax: arrow functions, template literals, destructuring</p>
+                    </div>
+                </div>
+                <h3 id="js-what">Some Concept of Javascript</h3>
+                <h2>DOM Manipulation</h2>
+                <p>JavaScript can access and change HTML elements on the page using the Document Object Model (DOM).
+                    Click the button below to see it live!</p>
+                <div class="code-block-css">
+                    <pre><span class="com">// Get an element and change its text</span>
+<span class="kw">const</span> box = document.<span class="kw">getElementById</span>(<span class="str">'output'</span>);
+box.textContent = <span class="str">"Hello from JavaScript! 👋"</span>;
+
+<span class="com">// Change its colour</span>
+box.style.color = <span class="str">"#e8c97e"</span>;</pre>
+                </div>
+                <div class="demo-box">
+                    <label>Live DOM Demo</label>
+                    <div style="display:flex; gap:0.8rem; flex-wrap:wrap; margin-bottom:0.8rem">
+                        <button class="js-btn"
+                            onclick="document.getElementById('domOut').textContent = '👋 Hello from JavaScript! DOM changed!'">Change
+                            Text</button>
+                        <button class="js-btn" onclick="document.getElementById('domOut').style.color = 'black'">Change
+                            Colour</button>
+                        <button class="js-btn"
+                            onclick="document.getElementById('domOut').textContent = 'Waiting for click...'">Reset</button>
+                    </div>
+                    <div id="domOut" class="output-box" style="color: rgb(110, 231, 183);">👋 Hello from JavaScript! DOM
+                        changed!</div>
+                </div>
+                <h2>Events</h2>
+                <p>JavaScript listens for user actions (events) like clicks, key presses, and mouse movements.</p>
+                <div class="code-block-css">
+                    <pre><span class="com">// addEventListener listens for events</span>
+document.<span class="kw">getElementById</span>(<span class="str">'myBtn'</span>)
+  .<span class="kw">addEventListener</span>(<span class="str">'click'</span>, <span class="kw">function</span>() {
+    <span class="kw">alert</span>(<span class="str">'Button was clicked!'</span>);
+  });</pre>
+                </div>
+                <div class="demo-box">
+                    <label>Key Press Event Demo</label>
+                    <input id="keyInput" type="text"
+                        style="width:100%; padding:0.7rem 1rem; border-radius:8px; background:#1a1d27; border:1px solid #252a35; color:var(--text); font-family:'DM Sans',sans-serif; font-size:0.9rem; outline:none; margin-bottom:0.6rem"
+                        placeholder="Type something here...">
+                    <div id="keyOut" class="output-box" style="color:var(--muted)">Start typing above...</div>
+                    <script>
+                        document.getElementById('keyInput').addEventListener('input', function () {
+                            const val = this.value;
+                            document.getElementById('keyOut').textContent =
+                                val ? `You typed: "${val}" (${val.length} characters)` : 'Start typing above...';
+                        });
+                    </script>
+                </div>
+                <h2>Array and Loops</h2>
+                <p>JavaScript arrays store multiple values. You can loop through them using forEach, map, or for...of.
+                </p>
+                <div class="code-block-css">
+                    <pre><span class="kw">const</span> skills = [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JavaScript"</span>, <span class="str">"PHP"</span>];
+
+skills.<span class="kw">forEach</span>(skill =&gt; {
+  console.<span class="kw">log</span>(<span class="str">`I know: ${skill}`</span>);
+});
+
+<span class="com">// map() returns a new array</span>
+<span class="kw">const</span> upper = skills.<span class="kw">map</span>(s =&gt; s.<span class="kw">toUpperCase</span>());
+<span class="com">// ["HTML", "CSS", "JAVASCRIPT", "PHP"]</span></pre>
+                </div>
+                <div class="demo-box">
+                    <label>Live Array Demo</label>
+                    <button class="js-btn" onclick="showSkills()">Show Skills Array</button>
+                    <div id="arrOut" class="output-box" style="color:var(--muted)">Original: [HTML, CSS, JavaScript,
+                        PHP, Bootstrap, MySQL]
+                        Uppercase: [HTML, CSS, JAVASCRIPT, PHP, BOOTSTRAP, MYSQL]</div>
+                    <script>
+                        function showSkills() {
+                            const skills = ["HTML", "CSS", "JavaScript", "PHP", "Bootstrap", "MySQL"];
+                            const upper = skills.map(s => s.toUpperCase());
+                            document.getElementById('arrOut').textContent =
+                                'Original: [' + skills.join(', ') + ']\nUppercase: [' + upper.join(', ') + ']';
+                        }
+                    </script>
+                </div>
+                <h2>Fetch API</h2>
+                <p>The Fetch API lets JavaScript send requests to a server without reloading the page — this is how
+                    modern web apps communicate with back-ends like PHP.</p>
+                <div class="code-block-css">
+                    <pre><span class="com">// Send a request to a PHP file</span>
+<span class="kw">fetch</span>(<span class="str">'api.php'</span>)
+  .<span class="kw">then</span>(response =&gt; response.<span class="kw">json</span>())
+  .<span class="kw">then</span>(data =&gt; {
+    console.<span class="kw">log</span>(data);
+    <span class="com">// Update the page with received data</span>
+  });
+</pre>
+                </div>
+                <h3 id="js-what">Demonstrating Javascript with Practical and live demo</h3>
+                <p>So in css we learned how to style html to make it better looking wth best font colors. Now, i am going to demonstrate Javascript how it give functionality to the web. So here is 2 form one with just css and another with Javascript.</p>
+                <div id="live-demoCss">
+                    <div id="live-demo-css2">
+                        <p>styling with css to make it attractive</p>
+                        <form>
+                            <span>Name:</span>
+                            <br>
+                            <input name="name" id="name" type="text" placeholder="Enter your name">
+                            <br>
+                            <span>Email:</span>
+                            <br>
+                            <input name="email" id="email" type="text" placeholder="Enter your email">
+                            <br>
+                            <span>Message:</span>
+                            <br>
+                            <textarea placeholder="Write your message....."> </textarea>
+                            <br>
+                            <button id="submit" type="submit">Submit</button>
+
+                        </form>
+
+                    </div>
+                    <div id="live-demo-css2">
+                        <p>
+                            Adding Javascript to make it functional
+                        </p>
+                        <form id="form">
+                            <span>Name:</span>
+                            <div class="element">
+                                <input id="fname" type="text" placeholder="Enter your name" onfocusout="myFunction()">
+                                <p id="name_error"></p>
+                            </div>
+                            <span>Email:</span>
+                            <div class="element">
+                                <input id="femail" type="text" placeholder="Enter your email" onfocusout="myFunction1()">
+                                <p id="email_error"></p>
+                            </div>
+                            <span>Message:</span>
+                            <div class="element">
+                                <textarea id="msg" placeholder="Write your message....."
+                                    onfocusout="myFunction2()"> </textarea>
+                                <p id="msg_error"></p>
+                            </div>
+                            <button id="submit" type="submit">Submit</button>
+
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+                  <!-- FOOTER -->
+  <footer class="footer-premium">
+    <div class="container-premium-js">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand-name"><span class="dot"></span> My Portfolio</div>
+          <p>A showcase of my skills in web development, demonstrating my ability to create static and dynamic applications.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Technologies</h5>
+          <a href="HTML.html">HTML</a>
+          <a href="CSS.html">CSS</a>
+          <a href="Javascript.html">JavaScript</a>
+          <a href="Bootstrap.css">Bootstrap</a>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <a href="index.html">Home</a>
+          <a href="fullstack.html">Full Stack</a>
+        </div>
+        <div class="footer-col">
+          <h5>Social Media</h5>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61576583191707"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AmishAle"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/amish.ale"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Copyright: Amish Ale</p>
+        <p>Built with HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+
+</html>

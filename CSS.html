@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="responsive-css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <h2 class="logo">E-Portfolio</h2>
+            <button class="toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="navbar">
+                <a href="full-stack.html" id="full">Full-Stack Development</a>
+                <a href="HTML.html" id="html"><i class="fa-brands fa-html5"></i>HTML</a>
+                <a href="CSS.html" id="css"><i class="fa-brands fa-css3-alt"></i>CSS</a>
+                <a href="Javascript.html" id="js"><i class="fa-brands fa-square-js"></i>Javascript</a>
+                <a href="Bootstrap.html" id="bootstrap"><i class="fa-brands fa-bootstrap"></i>Bootstrap</a>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="css-content">
+            <button id="BackBtn"><i class="fa-solid fa-arrow-left"><a href="index.html"></a></i></button>
+            <div class="css-topic">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h1>CSS</h1>
+            </div>
+            <div class="about-css">
+                <p class="define-css">CSS (Cascading Style Sheets) controls how HTML elements look — colours, fonts,
+                    spacing, layout, and animations.</p>
+                <h3 id="core">Core Concept</h3>
+                <!-- GRID -->
+                <div class="cc-grid">
+
+                    <!-- Card 1: Selectors & Specificity -->
+                    <div class="cc-card">
+                        <p class="cc-card-title">
+                            <i class="ti ti-target"></i>
+                            Selectors &amp; Specificity
+                        </p>
+                        <ul class="cc-list">
+                            <li><strong>Element</strong> &mdash; <code>p { }</code> &mdash; lowest</li>
+                            <li><strong>Class</strong> &mdash; <code>.card { }</code> &mdash; medium</li>
+                            <li><strong>ID</strong> &mdash; <code>#hero { }</code> &mdash; high</li>
+                            <li><strong>Inline</strong> &mdash; <code>style=""</code> &mdash; highest</li>
+                            <li><strong>Pseudo:</strong> <code>:hover</code>, <code>:focus</code></li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2: The Box Model -->
+                    <div class="cc-card">
+                        <p class="cc-card-title">
+                            <i class="ti ti-box"></i>
+                            The Box Model
+                        </p>
+                        <ul class="cc-list">
+                            <li><strong>Content</strong> &mdash; the text or image</li>
+                            <li><strong>Padding</strong> &mdash; space inside border</li>
+                            <li><strong>Border</strong> &mdash; outline around padding</li>
+                            <li><strong>Margin</strong> &mdash; space outside border</li>
+                            <li><code>box-sizing: border-box</code></li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3: Flexbox -->
+                    <div class="cc-card">
+                        <p class="cc-card-title">
+                            <i class="ti ti-layout-rows"></i>
+                            Flexbox
+                        </p>
+                        <ul class="cc-list">
+                            <li><code>display: flex</code></li>
+                            <li><code>justify-content: center</code></li>
+                            <li><code>align-items: center</code></li>
+                            <li><code>flex-wrap: wrap</code></li>
+                            <li><code>gap: 1rem</code></li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 4: CSS Grid — row 2, col 1 only -->
+                    <div class="cc-card full-row">
+                        <p class="cc-card-title">
+                            <i class="ti ti-layout-grid"></i>
+                            CSS Grid
+                        </p>
+                        <ul class="cc-list">
+                            <li><code>display: grid</code></li>
+                            <li><code>grid-template-columns: repeat(3, 1fr)</code></li>
+                            <li><code>grid-column: span 2</code></li>
+                            <li><code>gap: 1rem</code></li>
+                            <li><strong>Best for 2D layouts</strong></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <h3 id="css-what">What is CSS ?</h3>
+                <p>CSS rules follow this pattern: a selector targets an HTML element, and a declaration sets how it
+                    should look.</p>
+                <img id="css=img" src="image/css.jpeg" alt="css">
+                <div class="section">
+                    <h3 id="css-what">Types of Selectors</h3>
+                    <div class="info-card">
+                        <h3>Element — <code style="color:var(--accent2); font-size:0.85rem">h1, p, div</code></h3>
+                        <p>Targets all matching HTML elements</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Class — <code style="color:var(--accent2); font-size:0.85rem">.card</code></h3>
+                        <p>Targets elements with a specific class</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>ID — <code style="color:var(--accent2); font-size:0.85rem">#header</code></h3>
+                        <p>Targets a single unique element</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Pseudo — <code style="color:var(--accent2); font-size:0.85rem">:hover</code></h3>
+                        <p>Targets elements in a certain state</p>
+                    </div>
+                </div>
+                <div class="section-css">
+                    <h3 id="css-what">The CSS Box Model</h3>
+                    <p>Every HTML element is a rectangular box. The box model defines: <strong
+                            style="color:var(--accent)">content</strong>, <strong
+                            style="color:var(--accent2)">padding</strong>, <strong
+                            style="color:var(--green)">border</strong>, and <strong
+                            style="color:var(--red)">margin</strong>.</p>
+                    <div class="code-block-css">
+                        <pre><span class="kw">.box</span> {
+    <span class="attr">margin</span>:  <span class="str">20px</span>;    <span class="com">/* space outside */</span>
+    <span class="attr">border</span>:  <span class="str">2px solid gold</span>;
+    <span class="attr">padding</span>: <span class="str">16px</span>;    <span class="com">/* space inside */</span>
+    <span class="attr">width</span>:   <span class="str">200px</span>;   <span class="com">/* content width */</span>
+    }</pre>
+                    </div>
+                </div>
+                <img src="image/css-box-model.png" id="css-box-model">
+                <div class="section">
+                    <h3 id="css-what">Flexbox Layout</h3>
+                    <p>Flexbox makes it easy to arrange items in a row or column and control spacing between them.</p>
+                    <div class="code-block-css">
+                        <pre><span class="kw">.container</span> {
+  <span class="attr">display</span>:         <span class="str">flex</span>;
+  <span class="attr">gap</span>:             <span class="str">1rem</span>;
+  <span class="attr">justify-content</span>: <span class="str">space-between</span>;
+  <span class="attr">align-items</span>:     <span class="str">center</span>;
+}</pre>
+                    </div>
+                    <div class="demo-box">
+                        <label>Live Flexbox Demo</label>
+                        <div class="flex-demo">
+                            <div class="flex-item">Item 1</div>
+                            <div class="flex-item">Item 2</div>
+                            <div class="flex-item">Item 3</div>
+                            <div class="flex-item">Item 4</div>
+                            <div class="flex-item">Item 5</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section">
+                    <h3 id="css-what">CSS Animations</h3>
+                    <p>CSS can animate elements without any JavaScript using <code>@keyframes</code>.</p>
+                    <div class="code-block-animation">
+                        <pre>@keyframes pulse {
+  0%, 100% { <span class="attr">opacity</span>: <span class="str">1</span>; <span class="attr">transform</span>: <span class="str">scale(1)</span>; }
+  50%       { <span class="attr">opacity</span>: <span class="str">0.6</span>; <span class="attr">transform</span>: <span class="str">scale(1.05)</span>; }
+}
+
+<span class="kw">.animated</span> {
+  <span class="attr">animation</span>: <span class="str">pulse 2s ease-in-out infinite</span>;
+}</pre>
+                    </div>
+                    <div class="demo-box">
+                        <label>Live Animation</label>
+                        <div style="display:flex; gap:1rem; align-items:center;">
+                            <div style="
+          width:50px; height:50px; border-radius:50%;
+          background:#e8c97e;
+          animation: pulse0 2s ease-in-out 0s infinite;
+        "></div>
+                            <style>
+                                @keyframes pulse0 {
+
+                                    0%,
+                                    100% {
+                                        opacity: 1;
+                                        transform: scale(1)
+                                    }
+
+                                    50% {
+                                        opacity: 0.5;
+                                        transform: scale(1.15)
+                                    }
+                                }
+                            </style>
+                            <div style="
+          width:50px; height:50px; border-radius:50%;
+          background:#7eb8e8;
+          animation: pulse1 2s ease-in-out 0.4s infinite;
+        "></div>
+                            <style>
+                                @keyframes pulse1 {
+
+                                    0%,
+                                    100% {
+                                        opacity: 1;
+                                        transform: scale(1)
+                                    }
+
+                                    50% {
+                                        opacity: 0.5;
+                                        transform: scale(1.15)
+                                    }
+                                }
+                            </style>
+                            <div style="
+          width:50px; height:50px; border-radius:50%;
+          background:#6ee7b7;
+          animation: pulse2 2s ease-in-out 0.8s infinite;
+        "></div>
+                            <style>
+                                @keyframes pulse2 {
+
+                                    0%,
+                                    100% {
+                                        opacity: 1;
+                                        transform: scale(1)
+                                    }
+
+                                    50% {
+                                        opacity: 0.5;
+                                        transform: scale(1.15)
+                                    }
+                                }
+                            </style>
+                            <span style="color:var(--muted); font-size:0.85rem">Watch them pulse!</span>
+                        </div>
+                    </div>
+                </div>
+                <h3 id="prac">Demonstrating CSS with Practical and live demo</h3>
+                <p id="compare">As we know that html is just structure for web. Whereas Css is used to style, design and give a good visual to the html.
+                    So in this demonstration i have demonstarte 2 form where one represents just HTML where no css is applied and another form is styled using CSS.
+                </p>
+                <div id="live-demoCss">
+                    <div id="live-demo-css">
+                        <p> raw html, no styling</p>
+                        <form>
+                            <span>Name:</span>
+                            <br>
+                            <input name="name" id="name" type="text" placeholder="Enter your name">
+                            <br>
+                            <span>Email:</span>
+                            <br>
+                            <input name="email" id="email" type="text" placeholder="Enter your email">
+                            <br>
+                            <span>Message:</span>
+                            <br>
+                            <textarea placeholder="Write your message....."> </textarea>
+                            <br>
+                            <button id="submit" type="submit">Submit</button>
+                        </form>
+
+                    </div>
+                    <div id="live-demo-css2">
+                        <p> styling with css</p>
+                        <form>
+                            <span>Name:</span>
+                            <br>
+                            <input name="name" id="name" type="text" placeholder="Enter your name">
+                            <br>
+                            <span>Email:</span>
+                            <br>
+                            <input name="email" id="email" type="text" placeholder="Enter your email">
+                            <br>
+                            <span>Message:</span>
+                            <br>
+                            <textarea placeholder="Write your message....."> </textarea>
+                            <br>
+                            <button id="submit" type="submit">Submit</button>
+                            
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+              <!-- FOOTER -->
+  <footer class="footer-premium">
+    <div class="container-premium-css">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand-name"><span class="dot"></span> My Portfolio</div>
+          <p>A showcase of my skills in web development, demonstrating my ability to create static and dynamic applications.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Technologies</h5>
+          <a href="HTML.html">HTML</a>
+          <a href="CSS.html">CSS</a>
+          <a href="Javascript.html">JavaScript</a>
+          <a href="Bootstrap.css">Bootstrap</a>
+        </div>
+        <div class="footer-col">
+          <h5>Pages</h5>
+          <a href="index.html">Home</a>
+          <a href="fullstack.html">Full Stack</a>
+        </div>
+        <div class="footer-col">
+          <h5>Social Media</h5>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61576583191707"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/AmishAle"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/amish.ale"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Copyright: Amish Ale</p>
+        <p>Built with HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html>
