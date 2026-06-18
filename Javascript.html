@@ -186,7 +186,7 @@ skills.<span class="kw">forEach</span>(skill =&gt; {
                 <div id="live-demoCss">
                     <div id="live-demo-css2">
                         <p>styling with css to make it attractive</p>
-                        <form>
+                        <form onsubmit="event.preventDefault();">
                             <span>Name:</span>
                             <br>
                             <input name="name" id="name" type="text" placeholder="Enter your name">
@@ -208,7 +208,7 @@ skills.<span class="kw">forEach</span>(skill =&gt; {
                         <p>
                             Adding Javascript to make it functional
                         </p>
-                        <form id="form">
+                        <form id="form" onsubmit="event.preventDefault();">
                             <span>Name:</span>
                             <div class="element">
                                 <input id="fname" type="text" placeholder="Enter your name" onfocusout="myFunction()">
